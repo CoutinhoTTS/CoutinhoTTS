@@ -1,0 +1,125 @@
+{
+  "coloredImage": false,
+  "backgroundColor": "#f6f8fa, #161b22",
+  "separatorColor": "#c5ced8, #484f58",
+  "imageColor": "#24292f, #c9d1d9",
+  "sections": [
+    {
+      "title": "coutinho@github",
+      "fields": [
+        {
+          "key": "OS",
+          "value": "macOS, Linux",
+          "keyColor": "#9a5700, #e3b341",
+          "valueColor": "#174b7f, #79c0ff"
+        },
+        {
+          "key": "Uptime.GitHub",
+          "value": "{{uptime}}",
+          "keyColor": "#9a5700, #e3b341",
+          "valueColor": "#174b7f, #79c0ff"
+        },
+        {
+          "key": "Host",
+          "value": "cowshed / Chengdu",
+          "keyColor": "#9a5700, #e3b341",
+          "valueColor": "#174b7f, #79c0ff"
+        },
+        {
+          "key": "Kernel",
+          "value": "Software Engineering",
+          "keyColor": "#9a5700, #e3b341",
+          "valueColor": "#174b7f, #79c0ff"
+        },
+        {
+          "key": "IDE",
+          "value": "Zed, Cursor",
+          "keyColor": "#9a5700, #e3b341",
+          "valueColor": "#174b7f, #79c0ff"
+        }
+      ]
+    },
+    {
+      "fields": [
+        {
+          "key": "Languages.Programming",
+          "value": "TypeScript, Rust, Go, Python",
+          "keyColor": "#9a5700, #e3b341",
+          "valueColor": "#174b7f, #79c0ff"
+        },
+        {
+          "key": "Languages.Computer",
+          "value": "Markdown, Bash",
+          "keyColor": "#9a5700, #e3b341",
+          "valueColor": "#174b7f, #79c0ff"
+        },
+        {
+          "key": "Languages.Real",
+          "value": "Chinese, English",
+          "keyColor": "#9a5700, #e3b341",
+          "valueColor": "#174b7f, #79c0ff"
+        }
+      ]
+    },
+    {
+      "fields": [
+        {
+          "key": "Hobbies.Software",
+          "value": "AI Agents, DevTools, Frontend",
+          "keyColor": "#9a5700, #e3b341",
+          "valueColor": "#174b7f, #79c0ff"
+        }
+      ]
+    },
+    {
+      "title": "- Contact",
+      "fields": [
+        {
+          "key": "Email",
+          "value": "609127295@qq.com",
+          "keyColor": "#9a5700, #e3b341",
+          "valueColor": "#174b7f, #79c0ff"
+        },
+        {
+          "key": "X/Twitter",
+          "value": "@coutinhoTTS",
+          "keyColor": "#9a5700, #e3b341",
+          "valueColor": "#174b7f, #79c0ff"
+        },
+        {
+          "key": "GitHub",
+          "value": "@CoutinhoTTS",
+          "keyColor": "#9a5700, #e3b341",
+          "valueColor": "#174b7f, #79c0ff"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "title": "- GitHub Stats",
+    "rows": [
+      {
+        "left": {
+          "key": "Repos",
+          "value": "{{repos}}"
+        },
+        "right": {
+          "key": "Stars",
+          "value": "{{stars}}"
+        }
+      },
+      {
+        "left": {
+          "key": "Commits",
+          "value": "{{commits}}"
+        },
+        "right": {
+          "key": "Followers",
+          "value": "{{followers}}"
+        }
+      },
+      "loc"
+    ]
+  },
+  "image": "https://raw.githubusercontent.com/CoutinhoTTS/CoutinhoTTS/main/assets/avatar.png"
+}
